@@ -1,0 +1,106 @@
+.admin-layout {
+  min-height: 100vh;
+}
+
+.admin-sider {
+  position: fixed;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  overflow: auto;
+  height: 100vh;
+  background: #001529 !important;
+  z-index: 100;
+}
+
+.admin-sider .ant-menu {
+  background: #001529;
+  border-right: none;
+}
+
+.admin-sider .ant-menu-item-selected {
+  background-color: #1890ff !important;
+}
+
+.admin-logo {
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background: rgba(255, 255, 255, 0.1);
+  margin: 16px;
+  border-radius: 8px;
+}
+
+.admin-header {
+  background: #001529;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 250px;
+  z-index: 99;
+  height: 64px;
+}
+
+.admin-header .ant-btn {
+  color: #fff;
+}
+
+.admin-header .ant-btn:hover {
+  color: #1890ff;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.admin-header .ant-avatar {
+  background: #1890ff;
+}
+
+.admin-header span {
+  color: #fff;
+}
+
+.admin-content {
+  margin-left: 250px;
+  margin-top: 64px;
+  padding: 24px;
+  background: #f0f2f5;
+  min-height: calc(100vh - 64px);
+}
+
+.admin-content > div {
+  background: #fff;
+  padding: 24px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.admin-layout .ant-layout-sider-collapsed ~ .ant-layout .admin-header {
+  left: 80px;
+}
+
+.admin-layout .ant-layout-sider-collapsed ~ .ant-layout .admin-content {
+  margin-left: 80px;
+}
+
+@media (max-width: 768px) {
+  .admin-sider {
+    position: fixed;
+    z-index: 1000;
+  }
+  
+  .admin-header {
+    left: 0 !important;
+  }
+  
+  .admin-content {
+    margin-left: 0 !important;
+    padding: 16px;
+  }
+}
+
